@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Sarita 💫</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Progress -->
+    <div class="progress">
+        <span id="progressBar"></span>
+    </div>
+
+    <div class="counter" id="counter">1 / 18</div>
+
+
+    <!-- ================= SLIDE 1 ================= -->
+
+    <section class="slide active">
+
+        <div class="container">
+
+            <span class="emoji">🌸</span>
+
+            <span class="badge">
+                A little something for you
+            </span>
+
+            <h1>
+                Hey Sarita! 👀
+            </h1>
+
+            <p class="subtitle">
+                Ye koi serious presentation nahi hai...
+                tension lene ki zarurat nahi 😂
+                Bas ek chhota sa interactive surprise hai,
+                kyunki normal "hi" se kaam chalana thoda boring ho gaya tha.
+            </p>
+
+            <button class="btn" onclick="nextSlide()">
+                Chalo Shuru Karein ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 2 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Slide 02 • Warning ⚠️
+            </span>
+
+            <h2>
+                Ek chhoti si warning...
+            </h2>
+
+            <div class="card">
+
+                <p class="large-text">
+                    Aage badhne se pehle mentally ready ho jao...
+                    <br><br>
+
+                    Kyunki is presentation mein tumhari
+                    <b>thodi tareef</b>,
+                    thodi <b>beizzati</b>,
+                    aur kaafi saari
+                    <b>bakwas</b> hone wali hai. 😂
+                </p>
+
+                <br>
+
+                <p>
+                    Complaint department currently closed. 😌
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 3 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Friendship Observation 🔎
+            </span>
+
+            <h2>
+                Sarita ke baare mein kuch observations
+            </h2>
+
+            <div class="grid">
+
+                <div class="info">
+                    <span class="big">😂</span>
+                    <b>Funny</b>
+
+                    <p>
+                        Normal conversation ko bhi
+                        interesting bana dena.
+                    </p>
+                </div>
+
+                <div class="info">
+                    <span class="big">😈</span>
+                    <b>Dangerous</b>
+
+                    <p>
+                        Kab kab kya bol do,
+                        koi guarantee nahi.
+                    </p>
+                </div>
+
+                <div class="info">
+                    <span class="big">🫶</span>
+                    <b>Special</b>
+
+                    <p>
+                        Good vibes wali friendship
+                        maintain karna.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 4 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Friendship Award 🏆
+            </span>
+
+            <h2>
+                And the award goes to...
+            </h2>
+
+            <div class="card">
+
+                <span class="award">
+                    🏆
+                </span>
+
+                <h2>
+                    SARITA
+                </h2>
+
+                <p class="large-text">
+                    <strong>
+                        "Most Likely To Make A Normal
+                        Conversation Weirdly Interesting"
+                    </strong>
+                </p>
+
+                <br>
+
+                <p>
+                    Jury ne unanimously decide kiya hai.
+                    Appeal ki koi possibility nahi hai. 😂
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 5 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                GAME 01 🎮
+            </span>
+
+            <h2>
+                How Well Do You Know Me?
+            </h2>
+
+            <div class="card">
+
+                <div
+                    class="quiz-question"
+                    id="quizQuestion">
+                </div>
+
+                <div
+                    class="choices"
+                    id="quizChoices">
+                </div>
+
+                <div
+                    class="result"
+                    id="quizResult">
+                </div>
+
+                <div class="score">
+                    Score:
+                    <span id="quizScore">0</span>/5
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 6 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Rapid Fire ⚡
+            </span>
+
+            <h2>
+                This or That?
+            </h2>
+
+            <p class="subtitle">
+                Har question mein ek option choose karo.
+                Overthinking allowed nahi hai 😌
+            </p>
+
+            <div class="choices">
+
+                <button
+                    class="choice rapid"
+                    onclick="rapid(this)">
+                    ☕ Chai
+                </button>
+
+                <button
+                    class="choice rapid"
+                    onclick="rapid(this)">
+                    🥤 Cold Drink
+                </button>
+
+                <button
+                    class="choice rapid"
+                    onclick="rapid(this)">
+                    🌙 Late Night
+                </button>
+
+                <button
+                    class="choice rapid"
+                    onclick="rapid(this)">
+                    🌅 Morning
+                </button>
+
+                <button
+                    class="choice rapid"
+                    onclick="rapid(this)">
+                    💬 Chat
+                </button>
+
+                <button
+                    class="choice rapid"
+                    onclick="rapid(this)">
+                    📞 Call
+                </button>
+
+            </div>
+
+            <div
+                class="result"
+                id="rapidResult">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 7 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Honesty Test 😶
+            </span>
+
+            <h2>
+                Sach Sach Batao...
+            </h2>
+
+            <div class="card">
+
+                <p class="large-text">
+                    Agar main tumhe bina reason message karu...
+                    <br><br>
+
+                    toh tum <b>khush</b> hogi
+                    ya sochogi
+                    <br><br>
+
+                    "Lo aa gaya pareshaan karne." 😂
+                </p>
+
+                <div class="choices">
+
+                    <button
+                        class="choice"
+                        onclick="honesty('khush')">
+                        😌 Thodi khush
+                    </button>
+
+                    <button
+                        class="choice"
+                        onclick="honesty('pareshaan')">
+                        😂 Pareshan
+                    </button>
+
+                </div>
+
+                <div
+                    class="result"
+                    id="honestyResult">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 8 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Just a little confession 👀
+            </span>
+
+            <h2>
+                Waise ek baat...
+            </h2>
+
+            <div class="card">
+
+                <p class="quote">
+                    “Tumse baat karna aadat ban raha hai…<br>
+                    aur mujhe aadatein jaldi nahi chhootti 😌”
+                </p>
+
+                <p class="small">
+                    Bas itna hi flirt allowed hai.
+                    Isse zyada ke liye permission leni padegi. 😂
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 9 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                GAME 02 🎁
+            </span>
+
+            <h2>
+                Pick A Mystery Box
+            </h2>
+
+            <p>
+                Ek box choose karo.
+                Dekhte hain kismat mein kya likha hai 👀
+            </p>
+
+            <div class="boxes">
+
+                <button
+                    class="mystery"
+                    onclick="openBox(this,0)">
+                    🎁
+                </button>
+
+                <button
+                    class="mystery"
+                    onclick="openBox(this,1)">
+                    🎁
+                </button>
+
+                <button
+                    class="mystery"
+                    onclick="openBox(this,2)">
+                    🎁
+                </button>
+
+            </div>
+
+            <div
+                class="result"
+                id="boxResult">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 10 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Friendship Level 📊
+            </span>
+
+            <h2>
+                Current Friendship Status
+            </h2>
+
+            <div class="card">
+
+                <p>
+                    Random friendship algorithm ke according:
+                </p>
+
+                <div class="friendship-icon">
+                    🤝💫
+                </div>
+
+                <h2>
+                    LEVEL 87 / 100
+                </h2>
+
+                <div class="meter">
+                    <span></span>
+                </div>
+
+                <p>
+                    87 isliye kyunki 100 kar diya toh
+                    tum attitude mein aa jaogi. 😂
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 11 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                GAME 03 🧠
+            </span>
+
+            <h2>
+                Guess The Vibe
+            </h2>
+
+            <div class="card">
+
+                <p class="quiz-question">
+                    Agar hum dono randomly bahar nikle
+                    aur plan hi na ho,
+                    toh sabse pehle kya hoga?
+                </p>
+
+                <div class="choices">
+
+                    <button
+                        class="choice"
+                        onclick="vibe(this,false)">
+                        🗺️ Proper planning
+                    </button>
+
+                    <button
+                        class="choice"
+                        onclick="vibe(this,true)">
+                        😂 "Dekhenge, kuch toh kar lenge"
+                    </button>
+
+                    <button
+                        class="choice"
+                        onclick="vibe(this,false)">
+                        📋 10-page itinerary
+                    </button>
+
+                    <button
+                        class="choice"
+                        onclick="vibe(this,false)">
+                        🏃 Wapas ghar
+                    </button>
+
+                </div>
+
+                <div
+                    class="result"
+                    id="vibeResult">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 12 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Friendly Roast 🔥
+            </span>
+
+            <h2>
+                Roast Meter
+            </h2>
+
+            <div class="card">
+
+                <p>
+                    Sarita ke saath friendship ka matlab:
+                </p>
+
+                <br>
+
+                <p class="large-text">
+                    "Ek dusre ko irritate karo,
+                    <br>
+                    phir wahi baat yaad karke hanso." 😂
+                </p>
+
+                <br>
+
+                <div class="meter">
+                    <span class="roast-meter"></span>
+                </div>
+
+                <p>
+                    Roast level:
+                    <b>68%</b> 🔥
+                </p>
+
+                <p class="small">
+                    Abhi safe zone mein hai. 😌
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 13 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Another tiny confession 😏
+            </span>
+
+            <h2>
+                Okay... one more thing
+            </h2>
+
+            <div class="card">
+
+                <p class="quote">
+                    “Friend toh ho… par thodi dangerous wali,
+                    kyunki tumse baat karte time pta nhi chlta kya bo do tum 
+                    But dill ❤️ k achhe ho😊”
+                </p>
+
+                <p class="small">
+                    Haan haan, ab zyada serious mat hona.
+                    M to kuchh bhi bolta hu Badmosh. 😂
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 14 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                GAME 04 🎲
+            </span>
+
+            <h2>
+                Random Challenge
+            </h2>
+
+            <div class="card">
+
+                <p
+                    id="challenge"
+                    class="large-text">
+                    Button dabao aur challenge
+                    accept karo 😈
+                </p>
+
+                <br>
+
+                <button
+                    class="btn"
+                    onclick="challenge()">
+                    Give Me A Challenge 🎲
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 15 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Friendship Check 🫶
+            </span>
+
+            <h2>
+                Ek honest question...
+            </h2>
+
+            <div class="card">
+
+                <p class="large-text">
+                    Agar future mein hum dono ki
+                    friendship ki ek movie bane...
+                    <br><br>
+                    toh genre kya hoga?
+                </p>
+
+                <div class="choices">
+
+                    <button
+                        class="choice"
+                        onclick="movie('Comedy')">
+                        😂 Comedy
+                    </button>
+
+                    <button
+                        class="choice"
+                        onclick="movie('Chaos')">
+                        🤯 Pure Chaos
+                    </button>
+
+                    <button
+                        class="choice"
+                        onclick="movie('Adventure')">
+                        🌎 Adventure
+                    </button>
+
+                    <button
+                        class="choice"
+                        onclick="movie('Everything')">
+                        🎬 Sab kuch
+                    </button>
+
+                </div>
+
+                <div
+                    class="result"
+                    id="movieResult">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 16 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Friendship Appreciation 💜
+            </span>
+
+            <h2>
+                But seriously...
+            </h2>
+
+            <div class="card">
+
+                <p class="large-text">
+                    Har friendship perfect nahi hoti.
+                    Kabhi baat hoti hai,
+                    kabhi Bakwas hoti hai,
+                    kabhi ek dusre ko irritate bhi karte hain. 😂
+                </p>
+
+                <br>
+
+                <p class="large-text">
+                    Lekin kuch log aise hote hain
+                    jinke saath normal si conversation bhi
+                    yaad reh jaati hai.
+                </p>
+
+                <br>
+
+                <p class="special-text">
+                    Aur tu unhi logon mein se ek hai. 🫶
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 17 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <span class="badge">
+                Almost Done... 👀
+            </span>
+
+            <h2>
+                Final Friendship Report
+            </h2>
+
+            <div class="grid">
+
+                <div class="info">
+                    <span class="big">😂</span>
+                    <b>Fun</b>
+                    <p>92%</p>
+                </div>
+
+                <div class="info">
+                    <span class="big">😈</span>
+                    <b>Pagalpanti</b>
+                    <p>96%</p>
+                </div>
+
+                <div class="info">
+                    <span class="big">🫶</span>
+                    <b>Friendship</b>
+                    <p>100%</p>
+                </div>
+
+            </div>
+
+            <br>
+
+            <p>
+                Result officially approved by the
+                totally unbiased friendship committee. 😌
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SLIDE 18 ================= -->
+
+    <section class="slide">
+
+        <div class="container">
+
+            <div class="card final-card">
+
+                <span class="emoji">
+                    🎉
+                </span>
+
+                <span class="badge">
+                    Mission Completed
+                </span>
+
+                <h1>
+                    That's It, Sarita! 💫
+                </h1>
+
+                <p class="large-text">
+                    Bas itna hi tha.
+                    Koi bada reason nahi...
+                    bas socha ek normal friendship ko
+                    thoda abnormal tareeke se celebrate
+                    kiya jaye. 😂
+                </p>
+
+                <br>
+
+                <p class="special-text">
+                    Stay the same, keep smiling,
+                    <br>
+                    aur haan... mujhe zyada ignore mat karna. 😌
+                </p>
+
+                <br>
+
+                <button
+                    class="btn"
+                    onclick="celebrate()">
+                    One Last Surprise 🎉
+                </button>
+
+                <p
+                    id="finalMessage"
+                    class="final-message">
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Navigation -->
+
+    <div class="nav">
+
+        <button
+            class="btn secondary"
+            id="backBtn"
+            onclick="prevSlide()">
+            ← Back
+        </button>
+
+        <button
+            class="btn"
+            id="nextBtn"
+            onclick="nextSlide()">
+            Next →
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
